@@ -50,13 +50,22 @@ Parte 2: GraphQL (Countries API)
 
 La principal diferencia es la eficiencia. En REST, si solo quiero el nombre del país, el endpoint me devuelve 50 campos más (over-fetching). En GraphQL, yo pedí únicamente name y capital, reduciendo el tamaño de la respuesta.
 
+<img width="1096" height="845" alt="image" src="https://github.com/user-attachments/assets/d2e74e00-20fd-4797-b476-97dc67374e8c" />
+
+
 2. ¿Cuántos requests REST necesitarías para reemplazar tu query más compleja? 
 Necesitaría 3 requests:
-/country/CO para datos básicos.
 
-/languages filtrado por el país para los detalles del idioma.
+-country/CO para datos básicos.
 
-/continents para traer la información de la región.  
+-languages filtrado por el país para los detalles del idioma.
+
+-continents para traer la información de la región.  
+
+<img width="1083" height="891" alt="image" src="https://github.com/user-attachments/assets/43cac529-900d-4162-9e27-e92e04c9d868" />
+
+<img width="1091" height="916" alt="image" src="https://github.com/user-attachments/assets/f218d8db-2193-4b88-9d41-bd8f77fcaab2" />
+
 
 3. ¿En qué proyecto real usarías GraphQL?
 
